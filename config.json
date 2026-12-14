@@ -1,0 +1,8 @@
+{
+  "contact": "jouw@email.nl",
+  "delay_seconds": 3,
+  "products": [
+    {"set_id": "10316", "name": "Rivendell", "urls": {"voorbeeldshop-1": "https://www.voorbeeldshop1.nl/lego-10316", "voorbeeldshop-2": "https://www.voorbeeldshop2.nl/lego-10316"}},
+    {"set_id": "10333", "name": "The Lord of the Rings: Barad-dûr", "urls": {"voorbeeldshop-1": "https://www.voorbeeldshop1.nl/lego-10333"}}
+  ]
+}
